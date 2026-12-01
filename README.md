@@ -9,6 +9,7 @@ Information Systems graduate (Cum Laude, GPA 3.84, full scholarship) from Univer
 I develop on Roblox with Luau: my summit game **Mount Nyong** has passed 155,000 visits with an 88% positive rating, and I design the UI systems my games ship with.
 Before games, I worked as a certified UI/UX designer — my SATUSEHAT redesign lifted its SUS score from 62 to 84, and my MRT Jakarta redesign made checkout 40% faster.
 These days I split my time between Roblox projects, client UI/UX work, and small React/TypeScript web apps like the ones below.
+AI-augmented builder: I work with AI agents and generative tools every day — prompt engineering for code, image and video generation, AI voice/TTS pipelines for my YouTube channel Hamud, and AI-assisted development workflows that ship real projects fast. I am also active on AI evaluation and training platforms (Micro1, Alignerr), reviewing and creating tasks that train and QA large language models.
 
 ## Skills
 
@@ -16,6 +17,7 @@ These days I split my time between Roblox projects, client UI/UX work, and small
 - **Design** — Figma, Canva, Design Systems, UI/UX Design, User Research, Usability Testing
 - **Web** — React, TypeScript, JavaScript, HTML/CSS, Vite
 - **Content** — CapCut, Motion Graphics, short-form educational video
+- **AI** — Prompt Engineering · Generative AI · AI-Assisted Development · LLM Evaluation (AI QA) · AI Content Production
 
 ## Featured Projects
 
