@@ -19,12 +19,20 @@ AI-augmented builder: I work with AI agents and generative tools every day — p
 - **Content** — CapCut, Motion Graphics, short-form educational video
 - **AI** — Prompt Engineering · Generative AI · AI-Assisted Development · LLM Evaluation (AI QA) · AI Content Production
 
+## Certifications
+
+- **Luau Level Test — Pro** (Roblox Studio · Luau, Dec 2026) — 17/17, 100%
+- **Luau Level Test — Medium** (Roblox Studio · Luau, Dec 2026) — 16/16, 100%
+- **Luau Level Test — Starter** (Roblox Studio · Luau, Dec 2026) — 15/16, 94%
+- **UI/UX Design — Certified Independent Study**, Startup Campus (2023)
+
 ## Featured Projects
 
 | Project | What it is | Stack |
 | --- | --- | --- |
 | **Mount Nyong** | Roblox summit-climbing game, later expanded with a fishing mode ("Summit x Fishing"). 155,000+ visits, 88% positive rating. Playable on Roblox under creator name kirax_w1. | Roblox Studio, Luau |
 | [RoBoard](https://github.com/kirax-12/roboard) | Analytics dashboard concept for Roblox game creators — track visits, retention, and revenue signals in one board. | React, TypeScript |
+| [Ajaia Docs](https://github.com/kirax-12/ajaia-docs) | Full-stack collaborative document editor built for the Ajaia Product Engineer assignment — rich-text editing, file import, sharing with owner/editor/viewer roles, and 12 automated tests. Live at https://ajaia-docs-mu-five.vercel.app | Express, SQLite/Turso, Vercel |
 | [SakuCatat (remike-expense-tracker)](https://github.com/kirax-12/remike-expense-tracker) | Personal expense tracker with monthly summaries and per-category breakdowns, formatted for Indonesian users. | React, TypeScript |
 | [remike-devkit](https://github.com/kirax-12/remike-devkit) | Small developer toolkit built while shipping other projects — the utilities I kept reaching for, in one place. | React, TypeScript |
 | [remike-weather](https://github.com/kirax-12/remike-weather) | Weather dashboard for Indonesian cities with current conditions and multi-day forecasts. | JavaScript |
@@ -39,6 +47,7 @@ More experiments (browser games, calculators, small tools) are in the repositori
 
 - Portfolio — https://kirax-12.github.io/remike-dev-portofolio/
 - LinkedIn — https://www.linkedin.com/in/wiranata-sutoyo-10a796240
+- YouTube (Hamud) — https://www.youtube.com/@HamudFakta
 - Email — wiranatasutoyo123@gmail.com
 
 Freelance and remote enquiries are welcome by email — Roblox development and UI/UX design are the fastest way to get a yes.
